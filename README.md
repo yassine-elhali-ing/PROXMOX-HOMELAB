@@ -19,7 +19,7 @@
 | | |
 |---|---|
 | **Project** | Proxmox Homelab: virtualization, network segmentation, private remote access, observability, SIEM, local AI and web hosting |
-| **Author** | `Mohamed Hamza Halouani` |
+| **Author** | `YASSINE ELHALI` |
 | **Platform** | Single physical server running Proxmox VE 9.x |
 | **Nature** | Personal learning and experimentation environment |
 
